@@ -19,6 +19,6 @@
     "editor.defaultFormatter": "jolars.panache"
   },
   "files.insertFinalNewline": true,
-  "conventionalCommits.emojiFormat": "emoji",
+  "conventionalCommits.gitmoji": false,
   "conventionalCommits.promptScopes": false
 }
