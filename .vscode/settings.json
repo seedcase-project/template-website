@@ -27,6 +27,6 @@
   },
   "files.insertFinalNewline": true,
   "typos.config": ".config/typos.toml",
-  "conventionalCommits.emojiFormat": "emoji",
+  "conventionalCommits.gitmoji": false,
   "conventionalCommits.promptScopes": false
 }
