@@ -10,7 +10,7 @@ permissions: read-all
 
 jobs:
   release:
-    if: "!startsWith(github.event.head_commit.message, 'build: 🔖 update version')"
+    if: "!startsWith(github.event.head_commit.message, 'build: update version')"
     runs-on: ubuntu-latest
     # To generate releases, this job needs write access to the repository contents.
     permissions:
